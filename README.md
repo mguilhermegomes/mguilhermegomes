@@ -10,7 +10,7 @@
 🎯 Focado em JavaScript, Node.js e Bancos de Dados  
 🧪 Estudando testes, segurança, Docker e boas práticas
 
-<p align="center">
+<p align="left">
     <a href="https://github.com/mguilhermegomes?tab=repositories&sort=stargazers">
         <img 
             alt="Total stars" 
