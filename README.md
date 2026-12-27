@@ -1,5 +1,5 @@
 <p align="center">
-    <img src="./assets/bannergithub.png" alt="Banner do perfil" width="1280">
+    <img src="./assets/banner-linkedin.png" alt="Banner do perfil" width="1280">
 </p>
 
 ---
@@ -31,7 +31,9 @@
 
 ## Sobre mim
 
-Tenho 17 anos e sou estudante do Ensino Médio integrado ao curso Técnico em Informática. Atualmente estudo desenvolvimento Full Stack por meio de cursos, formações e projetos práticos na Alura.  
+Desenvolvedor Full Stack em formação com foco em Back-end, construindo aplicações web e APIs REST escaláveis com Node.js, JavaScript e bancos de dados relacionais e NoSQL.
+
+Atualmente curso o Ensino Médio integrado ao Técnico em Informática na EEEP Lúcia Helena Viana Ribeiro (conclusão em 2027) e aprofundo meus conhecimentos em engenharia de software, testes automatizados, segurança e arquitetura de aplicações por meio de projetos práticos e formações na Alura.
 
 Sou apaixonado por tecnologia desde criança e gosto de transformar conhecimento em aplicações reais, buscando sempre aprender novas ferramentas e boas práticas de desenvolvimento.
 
